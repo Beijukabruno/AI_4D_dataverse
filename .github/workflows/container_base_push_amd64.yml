@@ -24,7 +24,7 @@ jobs:
       contents: read
       packages: read
     # Only run in your repo, or remove this line to run everywhere
-    if: ${{ github.repository_owner == 'brmm-test' }}
+    if: ${{ github.repository_owner == 'beijukabruno' }}
     outputs:
       base-image-ref: ${{ steps.determine-name.outputs.full-ref }}
 

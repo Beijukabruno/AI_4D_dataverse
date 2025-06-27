@@ -17,7 +17,7 @@ jobs:
         name: "Package & Push"
         runs-on: ubuntu-latest
         # Only run in upstream repo - avoid unnecessary runs in forks
-        if: ${{ github.repository_owner == 'IQSS' }}
+        if: ${{ github.repository_owner == 'beijukabruno' }}
         steps:
             # Checkout the pull request code as when merged
             - uses: actions/checkout@v4

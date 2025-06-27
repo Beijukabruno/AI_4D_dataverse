@@ -8,7 +8,7 @@ on:
         type: string
         description: "Reference of the base image to build on in full qualified form [<registry>/]<namespace>/<repo>:<tag>"
         required: false
-        default: "brmmtest/base:unstable"
+        default: "ai4d/base:unstable"
   pull_request:
     branches:
       - develop
@@ -31,7 +31,7 @@ jobs:
       contents: read
       packages: write
       pull-requests: write
-    if: ${{ github.repository_owner == 'brmm-test' }}
+    if: ${{ github.repository_owner == 'beijukabruno' }}
 
     steps:
       - name: Checkout and Setup Maven

@@ -5,7 +5,7 @@ on:
 jobs:
     dispatch:
         # Avoid being triggered by forks in upstream
-        if: ${{ github.repository_owner == 'IQSS' }}
+        if: ${{ github.repository_owner == 'beijukabruno' }}
         runs-on: ubuntu-latest
         steps:
             - name: Dispatch
