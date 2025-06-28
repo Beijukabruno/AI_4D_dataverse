@@ -10,7 +10,7 @@ on:
                 type: string
                 description: "Reference of the base image to build on in full qualified form [<registry>/]<namespace>/<repo>:<tag>"
                 required: false
-                default: "ai4d/base:unstable"
+                default: "gdcc/base:unstable"
     pull_request:
         branches:
             - develop

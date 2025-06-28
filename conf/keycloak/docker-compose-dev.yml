@@ -94,7 +94,7 @@ services:
 
   dev_bootstrap:
     container_name: "dev_bootstrap"
-    image: ai4d/configbaker:unstable
+    image: gdcc/configbaker:unstable
     restart: "no"
     command:
       - bootstrap.sh
@@ -106,7 +106,7 @@ services:
 
   dev_dv_initializer:
     container_name: "dev_dv_initializer"
-    image: ai4d/configbaker:unstable
+    image: gdcc/configbaker:unstable
     restart: "no"
     command:
       - sh
@@ -132,7 +132,7 @@ services:
 
   dev_solr_initializer:
     container_name: "dev_solr_initializer"
-    image: ai4d/configbaker:unstable
+    image: gdcc/configbaker:unstable
     restart: "no"
     command:
       - sh
@@ -184,7 +184,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    image: ai4d/keycloak
+    image: gdcc/keycloak
     hostname: keycloak
     environment:
       - KEYCLOAK_ADMIN=kcadmin

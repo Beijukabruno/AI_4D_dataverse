@@ -58,7 +58,7 @@ jobs:
       contents: read
       packages: read
     # Only run in upstream repo - avoid unnecessary runs in forks
-    if: ${{ github.repository_owner == 'beijukabruno' }}
+    if: ${{ github.repository_owner == 'IQSS' }}
     needs:
       - discover
     outputs:
@@ -109,7 +109,7 @@ jobs:
       - base-image
     # Only run in upstream repo - avoid unnecessary runs in forks.
     # TODO: If we add a push trigger later, we might want to prepend "always() &&" to ignore the status of the base job. Needs further investigation.
-    if: ${{ github.repository_owner == 'beijukabruno' }}
+    if: ${{ github.repository_owner == 'IQSS' }}
     outputs:
       supported_tag_matrix: ${{ steps.execute.outputs.supported_tag_matrix }}
       rebuilt_images: ${{ steps.execute.outputs.rebuilt_images }}
@@ -151,7 +151,7 @@ jobs:
       - discover
     # Only run in upstream repo - avoid unnecessary runs in forks.
     # TODO: If we add a push trigger later, we might want to prepend "always() &&" to ignore the status of the base job. Needs further investigation.
-    if: ${{ github.repository_owner == 'beijukabruno' }}
+    if: ${{ github.repository_owner == 'IQSS' }}
     outputs:
       supported_tag_matrix: ${{ steps.execute.outputs.supported_tag_matrix }}
       rebuilt_images: ${{ steps.execute.outputs.rebuilt_images }}
@@ -222,7 +222,7 @@ jobs:
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-          repository: ai4d/base
+          repository: gdcc/base
           short-description: "Dataverse Base Container image providing Payara application server and optimized configuration"
           readme-filepath: ./modules/container-base/README.md
 
@@ -247,7 +247,7 @@ jobs:
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-          repository: ai4d/dataverse
+          repository: gdcc/dataverse
           short-description: "Dataverse Application Container Image providing the executable"
           readme-filepath: ./src/main/docker/README.md
 
@@ -272,6 +272,6 @@ jobs:
         with:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
-          repository: ai4d/base
+          repository: gdcc/base
           short-description: "Dataverse Config Baker Container Image providing setup tooling and more"
           readme-filepath: ./modules/container-configbaker/README.md

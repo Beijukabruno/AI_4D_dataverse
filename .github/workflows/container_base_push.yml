@@ -30,7 +30,7 @@ jobs:
             contents: read
             packages: read
         # Only run in upstream repo - avoid unnecessary runs in forks
-        if: ${{ github.repository_owner == 'beijukabruno' }}
+        if: ${{ github.repository_owner == 'IQSS' }}
         outputs:
           base-image-ref: ${{ steps.determine-name.outputs.full-ref }}
 
